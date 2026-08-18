@@ -1,0 +1,44 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Welcome!",
+    "section": "",
+    "text": "Welcome to the Michigan State University (MSU) Political Science Methods Camp!\nThis 5-day summer camp will introduce you to the R programming language and environment for statistical computing. R has become the default programming language in much of political science because of the conveniences it provides for data wrangling, modeling and visualization. The goal of this camp is to give incoming PhD students a running start at the beginning of their program. The skills that we cover will show up again and again in the methods courses you take at MSU both in and outside of the department.\nOn this website you will find the code used for the MSU Methods Camp, information about the camp, our schedule, and additional resources to help you learn about coding in political science."
+  },
+  {
+    "objectID": "sched.html",
+    "href": "sched.html",
+    "title": "MSU Methods Camp",
+    "section": "",
+    "text": "Monday August 24\nCamp Introduction\nWe’ll start camp with an introduction to the PhD program by Shahryar Minhas, our Director of Graduate Studies (DGS)\nIntroduction to R and RStudio\nR has become a popular way to conduct research in political science because of the flexibility it provides us in manipulating, modeling and visualizing simple and complex types of data structures. And it’s free!\nToday we will be providing you an introduction to how to write “code” in R using the RStudio interface. You will need to have the following pieces of software downloaded:\n  Tuesday August 25\nGraduate School Information\nA representative from MSU’s Council of Graduate Students will say a few words before the start of camp.\nIntroduction to data manipulation in R using the Tidyverse\nToday we will begin a trip into the Tidyverse. One of the strongest cases for R is the ease with which it enables us to manipulate data for analyses and generate visualizations. Common manipulations that we need to do to data before we can start descriptive or modeling work include filtering to relevant observations, transforming variables, and generating summary statistics. The Tidyverse set of packages, and dplyr in particular, provide an increasingly popular approach to implement these types of manipulations in R.\n  Wednesday August 26\nAdvanced data manipulation using dplyr\n  Thursday August 27\nIntroduction to ggplot2: Univariate Statistics\n  Friday August 28\nIntroduction to ggpot2: Bivariate Statistics"
+  },
+  {
+    "objectID": "resour.html",
+    "href": "resour.html",
+    "title": "Articles & Books",
+    "section": "",
+    "text": "On this page you will find various resources to articles, books, webpages, code guides, and elsewhere that we hope will help as you learn methods at MSU.\n\nArticles & Books\nKing, Gary, Shiro Kuriwaki, and Yon Soo Park. 2020. “The ‘Math Prefresher’ and the Collective Future of Political Science Graduate Training.” PS: Political Science & Politics 53(3): 537-541. Link to the article\nArel-Bundock, Vincent. 2026. Model to Meaning: How to Interpret Statistical Models in R and Python. CRC Press.\n\n\nWebpages\nThe website for the marginal effects package, which you will likely use in PLS 801 & 803 https://marginaleffects.com/"
+  },
+  {
+    "objectID": "info.html",
+    "href": "info.html",
+    "title": "MSU Methods Camp",
+    "section": "",
+    "text": "All meetings will take place in 104 South Kedzie Hall.\nCamp will take place during August 24-28, 2026.\nWe’ll start at 10am and end at 3pm, with a lunch break from 12pm to 1pm, EST."
+  },
+  {
+    "objectID": "info.html#general-information",
+    "href": "info.html#general-information",
+    "title": "MSU Methods Camp",
+    "section": "",
+    "text": "All meetings will take place in 104 South Kedzie Hall.\nCamp will take place during August 24-28, 2026.\nWe’ll start at 10am and end at 3pm, with a lunch break from 12pm to 1pm, EST."
+  },
+  {
+    "objectID": "info.html#contact-information",
+    "href": "info.html#contact-information",
+    "title": "MSU Methods Camp",
+    "section": "Contact Information",
+    "text": "Contact Information\nShahryar Minhas: minhassh [at] msu [dot] edu\nAndy Halterman\nSoyeon Park\nMatt Cota: cotamatt [at] msu [dot] edu"
+  }
+]

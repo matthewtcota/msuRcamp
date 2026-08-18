@@ -1,0 +1,15 @@
+---
+title: ""
+---
+
+On this page you will find various resources to articles, books, webpages, code guides, and elsewhere that we hope will help as you learn methods at MSU. 
+
+# Articles & Books
+
+King, Gary, Shiro Kuriwaki, and Yon Soo Park. 2020. "The 'Math Prefresher' and the Collective Future of Political Science Graduate Training." *PS: Political Science & Politics* 53(3): 537-541. [Link to the article](https://gking.harvard.edu/files/prefresher.pdf)
+
+Arel-Bundock, Vincent. 2026. *Model to Meaning: How to Interpret Statistical Models in R and Python.* CRC Press.
+
+# Webpages
+
+The website for the marginal effects package, which you will likely use in PLS 801 & 803 https://marginaleffects.com/

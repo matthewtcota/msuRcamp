@@ -1,0 +1,13 @@
+---
+title: "Welcome!"
+---
+
+Welcome to the Michigan State University (MSU) Political Science Methods Camp!
+
+This 5-day summer camp will introduce you to the R programming language and environment for statistical computing. R has become the default programming language in much of political science because of the conveniences it provides for data wrangling, modeling and visualization. The goal of this camp is to give incoming PhD students a running start at the beginning of their program. The skills that we cover will show up again and again in the methods courses you take at MSU both in and outside of the department.
+
+On this website you will find the code used for the MSU Methods Camp, information about the camp, our schedule, and additional resources to help you learn about coding in political science.
+
+<br>
+
+![](files/yespls.jpg){width=50% fig-align="center"}
