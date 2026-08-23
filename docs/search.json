@@ -4,41 +4,48 @@
     "href": "index.html",
     "title": "Welcome!",
     "section": "",
-    "text": "Welcome to the Michigan State University (MSU) Political Science Methods Camp!\nThis 5-day summer camp will introduce you to the R programming language and environment for statistical computing. R has become the default programming language in much of political science because of the conveniences it provides for data wrangling, modeling and visualization. The goal of this camp is to give incoming PhD students a running start at the beginning of their program. The skills that we cover will show up again and again in the methods courses you take at MSU both in and outside of the department.\nOn this website you will find the code used for the MSU Methods Camp, information about the camp, our schedule, and additional resources to help you learn about coding in political science."
+    "text": "Welcome to the Michigan State University (MSU) Political Science R Camp!\nThis 5-day summer camp will introduce you to the R programming language and environment for statistical computing. R has become the default programming language in much of political science because of the conveniences it provides for data wrangling, modeling, and visualization. The goal of this camp is to give incoming PhD students a running start at the beginning of their program. The skills that we cover will show up again and again in the methods courses you take at MSU both in and outside of the department.\nOn this website you will find the code used for the camp, information about the camp, our schedule, and additional resources to help you learn about coding in political science."
   },
   {
     "objectID": "sched.html",
     "href": "sched.html",
-    "title": "MSU Methods Camp",
+    "title": "MSU R Camp",
     "section": "",
-    "text": "Monday August 24\nCamp Introduction\nWe’ll start camp with an introduction to the PhD program by Shahryar Minhas, our Director of Graduate Studies (DGS)\nIntroduction to R and RStudio\nR has become a popular way to conduct research in political science because of the flexibility it provides us in manipulating, modeling and visualizing simple and complex types of data structures. And it’s free!\nToday we will be providing you an introduction to how to write “code” in R using the RStudio interface. You will need to have the following pieces of software downloaded:\n  Tuesday August 25\nGraduate School Information\nA representative from MSU’s Council of Graduate Students will say a few words before the start of camp.\nIntroduction to data manipulation in R using the Tidyverse\nToday we will begin a trip into the Tidyverse. One of the strongest cases for R is the ease with which it enables us to manipulate data for analyses and generate visualizations. Common manipulations that we need to do to data before we can start descriptive or modeling work include filtering to relevant observations, transforming variables, and generating summary statistics. The Tidyverse set of packages, and dplyr in particular, provide an increasingly popular approach to implement these types of manipulations in R.\n  Wednesday August 26\nAdvanced data manipulation using dplyr\n  Thursday August 27\nIntroduction to ggplot2: Univariate Statistics\n  Friday August 28\nIntroduction to ggpot2: Bivariate Statistics"
+    "text": "Monday August 24\nCamp Introduction\nWe’ll start camp with an introduction to the PhD program by Shahryar Minhas, our Director of Graduate Studies (DGS).\nIntroduction to R and RStudio\nR has become a popular way to conduct research in political science because of the flexibility it provides us in manipulating, modeling and visualizing simple and complex types of data structures. And it’s free!\nToday we will be providing you an introduction to how to write code in R using the RStudio interface. You will need to have the following pieces of software downloaded:\n\nLink to the download R\nLink to the download RStudio\n\nYou will also need to download these files for today’s class:\n\nClick to download Monday’s files\n\n  Tuesday August 25\nGraduate School Information\nA representative from MSU’s Council of Graduate Students will say a few words before the start of camp.\nIntroduction to data manipulation in R using the tidyverse\nToday we will learn the essentials of data manipulation using tidyverse, and a little bit of base R! One of the strongest cases for R is the ease with which it enables us to manipulate data for analyses and generate visualizations. Common manipulations that we need to do to data before we can start descriptive or modeling work include filtering to relevant observations, transforming variables, and generating summary statistics. The set of packages the tidyverse provides, dplyr in particular, give an increasingly popular approach to implement these types of manipulations in R. We’ll be working with data on U.S. Supreme Court Justices to learn the basics of data manipulation.\nYou will to download these files for today’s class:\n\nClick to download Tuesday’s files\n\n  Wednesday August 26\nAdvanced data manipulation using dplyr\nToday we will build on Tuesday’s introduction to the tidyverse by practicing data manipulation with country-year data. We will practice creating variables with mutate(), if_else(), and case_when(), and calculating grouped summaries with group_by() and summarise(). We will also learn how to merge two datasets using joins. Throughout the session, we will work with data on membership in intergovernmental organizations (IGOs) and a subset of V-Dem indicators.\n\nLink to the tidyverse website\n\nYou will to download these files for today’s class:\n\nClick to download Wednesday’s files\n\n  Thursday August 27\nIntroduction to ggplot2: Univariate Statistics\nToday we’ll learn the basics of ggplot2, one of the most popular packages to create plots and data visualizations. Plotting in ggplot2 builds on what we learned from the tidyverse to create plots in a tidy format. We’ll begin with univariate variables and will focus on visualizing data in bar plots using geom_bar(). We will again be using the U.S. Supreme Court Justices data to understand the gender and ideological distribution of the Court, and tenure of the justices.\n\nLink to the ggplot2 website\n\nYou will to download these files for today’s class:\n\nClick to download Thursday’s files\n\n  Friday August 28\nIntroduction to ggpot2: Bivariate Statistics\nToday we will continue learning how to visualize data in R using ggplot2. We will focus on plots that help us understand change over time and relationships between continuous variables. Using a subset of the V-Dem country-year dataset, we will create line plots to examine how political institutions change over time, compare trends across countries, and use facet_wrap() to display the same plot separately for different groups. We will also create scatterplots , add linear trend lines with geom_smooth(), and practice improving figures with labels, themes, color palettes, and ggsave().\nYou will to download these files for today’s class:\n\nClick to download Friday’s files"
   },
   {
     "objectID": "resour.html",
     "href": "resour.html",
     "title": "Articles & Books",
     "section": "",
-    "text": "On this page you will find various resources to articles, books, webpages, code guides, and elsewhere that we hope will help as you learn methods at MSU.\n\nArticles & Books\nKing, Gary, Shiro Kuriwaki, and Yon Soo Park. 2020. “The ‘Math Prefresher’ and the Collective Future of Political Science Graduate Training.” PS: Political Science & Politics 53(3): 537-541. Link to the article\nArel-Bundock, Vincent. 2026. Model to Meaning: How to Interpret Statistical Models in R and Python. CRC Press.\n\n\nWebpages\nThe website for the marginal effects package, which you will likely use in PLS 801 & 803 https://marginaleffects.com/"
+    "text": "On this page you will find various resources to articles, books, webpages, code guides, and elsewhere that we hope will help as you learn methods at MSU.\n\nArticles & Books\nGelman, Andrew, Jennifer Hill, and Aki Vehtari. 2020. Regression and Other Stories. Cambridge University Press.\nImai, Kosuke, and Nora Webb Williams. 2022. Quantitative Social Science: An Introduction in Tidyverse. Princeton University Press.\nKing, Gary, Shiro Kuriwaki, and Yon Soo Park. 2020. “The ‘Math Prefresher’ and the Collective Future of Political Science Graduate Training.” PS: Political Science & Politics 53(3): 537-541. Link to the article\nSumner, Jane L. 2025. R for Political Science Research: An Introduction for Absolute Beginners. Springer.\nArel-Bundock, Vincent. 2026. Model to Meaning: How to Interpret Statistical Models in R and Python. CRC Press.\n\n\nWebpages\nThe website for the marginaleffects package, which you will likely use in PLS 801, and 802 for post-estimation. Link to the website\nThe website for the Regression and Other Stories (Gelman, Hill, and Vehtari 2020), which includes lots of helpful information on regression and other statistical concepts you will learn about in PLS 801 and PLS 802. Link to the website"
   },
   {
     "objectID": "info.html",
     "href": "info.html",
-    "title": "MSU Methods Camp",
+    "title": "MSU R Camp",
     "section": "",
     "text": "All meetings will take place in 104 South Kedzie Hall.\nCamp will take place during August 24-28, 2026.\nWe’ll start at 10am and end at 3pm, with a lunch break from 12pm to 1pm, EST."
   },
   {
     "objectID": "info.html#general-information",
     "href": "info.html#general-information",
-    "title": "MSU Methods Camp",
+    "title": "MSU R Camp",
     "section": "",
     "text": "All meetings will take place in 104 South Kedzie Hall.\nCamp will take place during August 24-28, 2026.\nWe’ll start at 10am and end at 3pm, with a lunch break from 12pm to 1pm, EST."
   },
   {
     "objectID": "info.html#contact-information",
     "href": "info.html#contact-information",
-    "title": "MSU Methods Camp",
+    "title": "MSU R Camp",
     "section": "Contact Information",
-    "text": "Contact Information\nShahryar Minhas: minhassh [at] msu [dot] edu\nAndy Halterman\nSoyeon Park\nMatt Cota: cotamatt [at] msu [dot] edu"
+    "text": "Contact Information\nShahryar Minhas: minhassh [at] msu [dot] edu\nAndy Halterman halterm3 [at] msu [dot] edu\nSoyeon Park sypark [at] msu [dot] edu\nMatt Cota: cotamatt [at] msu [dot] edu"
+  },
+  {
+    "objectID": "code.html",
+    "href": "code.html",
+    "title": "MSU R Camp",
+    "section": "",
+    "text": "On this page you will find links to download the code files for each day of camp. You can also find these files on the Schedule page, but we repeat them here in case you need to download a file quickly.\n\nMonday’s files (Click to download)\nTuesday’s files (Click to download)\nWednesday’s files (Click to download)\nThursday’s files (Click to download)\nFriday’s files (Click to download)"
   }
 ]

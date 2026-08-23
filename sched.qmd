@@ -6,13 +6,21 @@ title: ""
 
 *Camp Introduction*
 
-We'll start camp with an introduction to the PhD program by Shahryar Minhas, our Director of Graduate Studies (DGS)
+We'll start camp with an introduction to the PhD program by Shahryar Minhas, our Director of Graduate Studies (DGS).
 
 *Introduction to R and RStudio*
 
 R has become a popular way to conduct research in political science because of the flexibility it provides us in manipulating, modeling and visualizing simple and complex types of data structures. And it’s free!
 
-Today we will be providing you an introduction to how to write “code” in R using the RStudio interface. You will need to have the following pieces of software downloaded:
+Today we will be providing you an introduction to how to write code in R using the RStudio interface. You will need to have the following pieces of software downloaded:
+
+* [Link to the download R](https://mirror.its.umich.edu/cran/)
+
+* [Link to the download RStudio](https://docs.posit.co/ide/user/#rstudio-ide-oss-downloads)
+
+You will also need to download these files for today's class:
+
+* [Click to download Monday's files](files/1_Monday_Intro.zip)
 
 <br>
 <br>
@@ -22,9 +30,13 @@ Today we will be providing you an introduction to how to write “code” in R u
 
 A representative from MSU's Council of Graduate Students will say a few words before the start of camp.
 
-*Introduction to data manipulation in R using the Tidyverse*
+*Introduction to data manipulation in R using the `tidyverse`*
 
-Today we will begin a trip into the Tidyverse. One of the strongest cases for R is the ease with which it enables us to manipulate data for analyses and generate visualizations. Common manipulations that we need to do to data before we can start descriptive or modeling work include filtering to relevant observations, transforming variables, and generating summary statistics. The Tidyverse set of packages, and dplyr in particular, provide an increasingly popular approach to implement these types of manipulations in R.
+Today we will learn the essentials of data manipulation using `tidyverse`, and a little bit of `base R`! One of the strongest cases for R is the ease with which it enables us to manipulate data for analyses and generate visualizations. Common manipulations that we need to do to data before we can start descriptive or modeling work include filtering to relevant observations, transforming variables, and generating summary statistics. The set of packages the `tidyverse` provides, dplyr in particular, give an increasingly popular approach to implement these types of manipulations in R. We'll be working with data on U.S. Supreme Court Justices to learn the basics of data manipulation.
+
+You will to download these files for today's class:
+
+* [Click to download Tuesday's files](files/2_Tuesday_DataManipulationI.zip)
 
 <br>
 <br>
@@ -32,14 +44,36 @@ Today we will begin a trip into the Tidyverse. One of the strongest cases for R 
 
 *Advanced data manipulation using dplyr*
 
+Today we will build on Tuesday’s introduction to the `tidyverse` by practicing data manipulation with country-year data. We will practice creating variables with `mutate()`, `if_else()`, and `case_when()`, and calculating grouped summaries with `group_by()` and `summarise()`. We will also learn how to merge two datasets using joins. Throughout the session, we will work with data on membership in intergovernmental organizations (IGOs) and a subset of V-Dem indicators.
+
+* [Link to the `tidyverse` website](https://tidyverse.org/)
+
+You will to download these files for today's class:
+
+* [Click to download Wednesday's files](3_Wednesday_DataManipulationII.zip)
+
 <br>
 <br>
 <u>**Thursday August 27**</u>
 
 *Introduction to ggplot2: Univariate Statistics*
 
+Today we'll learn the basics of `ggplot2`, one of the most popular packages to create plots and data visualizations. Plotting in `ggplot2` builds on what we learned from the `tidyverse` to create plots in a tidy format. We'll begin with univariate variables and will focus on visualizing data in bar plots using `geom_bar()`. We will again be using the U.S. Supreme Court Justices data to understand the gender and ideological distribution of the Court, and tenure of the justices.
+
+* [Link to the `ggplot2` website](https://ggplot2.tidyverse.org/)
+
+You will to download these files for today's class:
+
+* [Click to download Thursday's files](4_Thursday_DataVisualizationI.zip)
+
 <br>
 <br>
 <u>**Friday August 28**</u>
 
 *Introduction to ggpot2: Bivariate Statistics*
+
+Today we will continue learning how to visualize data in R using `ggplot2`. We will focus on plots that help us understand change over time and relationships between continuous variables. Using a subset of the V-Dem country-year dataset, we will create line plots to examine how political institutions change over time, compare trends across countries, and use `facet_wrap()` to display the same plot separately for different groups. We will also create scatterplots , add linear trend lines with `geom_smooth()`, and practice improving figures with labels, themes, color palettes, and `ggsave()`.
+
+You will to download these files for today's class:
+
+* [Click to download Friday's files](5_Friday_DataVisualizationII.zip)

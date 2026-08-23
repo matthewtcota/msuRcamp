@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>sched – MSU Methods Camp</title>
+<title>sched – MSU R Camp</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -42,7 +42,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-1ade41ed3b6690c66dab3a9afc686519.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-befcacc6e8fceb90175734a3e2c4f43a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -83,7 +83,7 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">MSU Methods Camp</span>
+    <span class="navbar-title">MSU R Camp</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -105,8 +105,12 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Schedule</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="./code.html"> 
+<span class="menu-text">Camp Files</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./resour.html"> 
-<span class="menu-text">Resources</span></a>
+<span class="menu-text">Extra Resources</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -130,21 +134,54 @@ ul.task-list li input[type="checkbox"] {
 
 <p><u><strong>Monday August 24</strong></u></p>
 <p><em>Camp Introduction</em></p>
-<p>We’ll start camp with an introduction to the PhD program by Shahryar Minhas, our Director of Graduate Studies (DGS)</p>
+<p>We’ll start camp with an introduction to the PhD program by Shahryar Minhas, our Director of Graduate Studies (DGS).</p>
 <p><em>Introduction to R and RStudio</em></p>
 <p>R has become a popular way to conduct research in political science because of the flexibility it provides us in manipulating, modeling and visualizing simple and complex types of data structures. And it’s free!</p>
-<p>Today we will be providing you an introduction to how to write “code” in R using the RStudio interface. You will need to have the following pieces of software downloaded:</p>
+<p>Today we will be providing you an introduction to how to write code in R using the RStudio interface. You will need to have the following pieces of software downloaded:</p>
+<ul>
+<li><p><a href="https://mirror.its.umich.edu/cran/">Link to the download R</a></p></li>
+<li><p><a href="https://docs.posit.co/ide/user/#rstudio-ide-oss-downloads">Link to the download RStudio</a></p></li>
+</ul>
+<p>You will also need to download these files for today’s class:</p>
+<ul>
+<li><a href="files/1_Monday_Intro.zip">Click to download Monday’s files</a></li>
+</ul>
 <p><br> <br> <u><strong>Tuesday August 25</strong></u></p>
 <p><em>Graduate School Information</em></p>
 <p>A representative from MSU’s Council of Graduate Students will say a few words before the start of camp.</p>
-<p><em>Introduction to data manipulation in R using the Tidyverse</em></p>
-<p>Today we will begin a trip into the Tidyverse. One of the strongest cases for R is the ease with which it enables us to manipulate data for analyses and generate visualizations. Common manipulations that we need to do to data before we can start descriptive or modeling work include filtering to relevant observations, transforming variables, and generating summary statistics. The Tidyverse set of packages, and dplyr in particular, provide an increasingly popular approach to implement these types of manipulations in R.</p>
+<p><em>Introduction to data manipulation in R using the <code>tidyverse</code></em></p>
+<p>Today we will learn the essentials of data manipulation using <code>tidyverse</code>, and a little bit of <code>base R</code>! One of the strongest cases for R is the ease with which it enables us to manipulate data for analyses and generate visualizations. Common manipulations that we need to do to data before we can start descriptive or modeling work include filtering to relevant observations, transforming variables, and generating summary statistics. The set of packages the <code>tidyverse</code> provides, dplyr in particular, give an increasingly popular approach to implement these types of manipulations in R. We’ll be working with data on U.S. Supreme Court Justices to learn the basics of data manipulation.</p>
+<p>You will to download these files for today’s class:</p>
+<ul>
+<li><a href="files/2_Tuesday_DataManipulationI.zip">Click to download Tuesday’s files</a></li>
+</ul>
 <p><br> <br> <u><strong>Wednesday August 26</strong></u></p>
 <p><em>Advanced data manipulation using dplyr</em></p>
+<p>Today we will build on Tuesday’s introduction to the <code>tidyverse</code> by practicing data manipulation with country-year data. We will practice creating variables with <code>mutate()</code>, <code>if_else()</code>, and <code>case_when()</code>, and calculating grouped summaries with <code>group_by()</code> and <code>summarise()</code>. We will also learn how to merge two datasets using joins. Throughout the session, we will work with data on membership in intergovernmental organizations (IGOs) and a subset of V-Dem indicators.</p>
+<ul>
+<li><a href="https://tidyverse.org/">Link to the <code>tidyverse</code> website</a></li>
+</ul>
+<p>You will to download these files for today’s class:</p>
+<ul>
+<li><a href="3_Wednesday_DataManipulationII.zip">Click to download Wednesday’s files</a></li>
+</ul>
 <p><br> <br> <u><strong>Thursday August 27</strong></u></p>
 <p><em>Introduction to ggplot2: Univariate Statistics</em></p>
+<p>Today we’ll learn the basics of <code>ggplot2</code>, one of the most popular packages to create plots and data visualizations. Plotting in <code>ggplot2</code> builds on what we learned from the <code>tidyverse</code> to create plots in a tidy format. We’ll begin with univariate variables and will focus on visualizing data in bar plots using <code>geom_bar()</code>. We will again be using the U.S. Supreme Court Justices data to understand the gender and ideological distribution of the Court, and tenure of the justices.</p>
+<ul>
+<li><a href="https://ggplot2.tidyverse.org/">Link to the <code>ggplot2</code> website</a></li>
+</ul>
+<p>You will to download these files for today’s class:</p>
+<ul>
+<li><a href="4_Thursday_DataVisualizationI.zip">Click to download Thursday’s files</a></li>
+</ul>
 <p><br> <br> <u><strong>Friday August 28</strong></u></p>
 <p><em>Introduction to ggpot2: Bivariate Statistics</em></p>
+<p>Today we will continue learning how to visualize data in R using <code>ggplot2</code>. We will focus on plots that help us understand change over time and relationships between continuous variables. Using a subset of the V-Dem country-year dataset, we will create line plots to examine how political institutions change over time, compare trends across countries, and use <code>facet_wrap()</code> to display the same plot separately for different groups. We will also create scatterplots , add linear trend lines with <code>geom_smooth()</code>, and practice improving figures with labels, themes, color palettes, and <code>ggsave()</code>.</p>
+<p>You will to download these files for today’s class:</p>
+<ul>
+<li><a href="5_Friday_DataVisualizationII.zip">Click to download Friday’s files</a></li>
+</ul>
 
 
 

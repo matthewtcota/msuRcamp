@@ -3,7 +3,7 @@ project:
   output-dir: docs
 
 website:
-  title: "MSU Methods Camp"
+  title: "MSU R Camp"
   navbar:
     left:
       - href: index.qmd
@@ -12,8 +12,10 @@ website:
         text: Information
       - href: sched.qmd
         text: Schedule
+      - href: code.qmd
+        text: Camp Files
       - href: resour.qmd
-        text: Resources
+        text: Extra Resources
 
 format:
   html:
