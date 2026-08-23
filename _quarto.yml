@@ -17,6 +17,8 @@ website:
         text: Camp Files
       - href: resour.qmd
         text: Extra Resources
+      - href: example.qmd
+        text: Example Code
 
 format:
   html:

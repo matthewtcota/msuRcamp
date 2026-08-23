@@ -112,6 +112,10 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link active" href="./resour.html" aria-current="page"> 
 <span class="menu-text">Extra Resources</span></a>
   </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./example.html"> 
+<span class="menu-text">Example Code</span></a>
+  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -145,16 +149,16 @@ ul.task-list li input[type="checkbox"] {
 <p>Arel-Bundock, Vincent. 2026. <em>Model to Meaning: How to Interpret Statistical Models in R and Python.</em> CRC Press.</p>
 <p>Gelman, Andrew, Jennifer Hill, and Aki Vehtari. 2020. <em>Regression and Other Stories</em>. Cambridge University Press.</p>
 <p>Imai, Kosuke, and Nora Webb Williams. 2022. <em>Quantitative Social Science: An Introduction in Tidyverse</em>. Princeton University Press.</p>
-<p>King, Gary, Shiro Kuriwaki, and Yon Soo Park. 2020. “The ‘Math Prefresher’ and the Collective Future of Political Science Graduate Training.” <em>PS: Political Science &amp; Politics</em> 53(3): 537-541. <a href="https://gking.harvard.edu/files/prefresher.pdf">Link to the article</a></p>
+<p>King, Gary, Shiro Kuriwaki, and Yon Soo Park. 2020. “The ‘Math Prefresher’ and the Collective Future of Political Science Graduate Training.” <em>PS: Political Science &amp; Politics</em> 53(3): 537-541. <a href="https://gking.harvard.edu/files/prefresher.pdf" class="external" target="_blank">Link to the article</a></p>
 <p>Sumner, Jane L. 2025. <em>R for Political Science Research: An Introduction for Absolute Beginners</em>. Springer.</p>
 <p>Wickham, Hadley, Mine Cetinkaya-Rundel, and Garrett Grolemund. 2023. <em>R for Data Science: Import, Tidy, Transform, Visualize, and Model Data</em>. 2nd Ed. O’Reilly Media.</p>
 </section>
 <section id="webpages" class="level1">
 <h1>Webpages</h1>
-<p>Andy Halterman’s website on data visualizations in politics! A great resource for all things <code>ggplot2</code>. <a href="https://andrewhalterman.com/courses/data_vis/">Link to Andy’s website</a></p>
-<p>The website for <em>R for Data Science</em> by (Wickham, Cetinkaya-Rundel, and Grolemund), which is a digital version of the book with many how-to’s and code examples. <a href="https://r4ds.hadley.nz/">Link to the website</a></p>
-<p>The website for the <code>marginaleffects</code> package, which you will likely use in PLS 801, and 802 for post-estimation. <a href="https://marginaleffects.com/">Link to the website</a></p>
-<p>The website for the <em>Regression and Other Stories</em> by Gelman, Hill, and Vehtari (2020), which includes lots of helpful information on regression and other statistical concepts you will learn about in PLS 801 and PLS 802. <a href="https://avehtari.github.io/ROS-Examples/index.html">Link to the website</a></p>
+<p>Andy Halterman’s website on data visualizations in politics! A great resource for all things <code>ggplot2</code>. <a href="https://andrewhalterman.com/courses/data_vis/" class="external" target="_blank">Link to Andy’s website</a></p>
+<p>The website for <em>R for Data Science</em> by (Wickham, Cetinkaya-Rundel, and Grolemund), which is a digital version of the book with many how-to’s and code examples. <a href="https://r4ds.hadley.nz/" class="external" target="_blank">Link to the website</a></p>
+<p>The website for the <code>marginaleffects</code> package, which you will likely use in PLS 801, and 802 for post-estimation. <a href="https://marginaleffects.com/" class="external" target="_blank">Link to the website</a></p>
+<p>The website for the <em>Regression and Other Stories</em> by Gelman, Hill, and Vehtari (2020), which includes lots of helpful information on regression and other statistical concepts you will learn about in PLS 801 and PLS 802. <a href="https://avehtari.github.io/ROS-Examples/index.html" class="external" target="_blank">Link to the website</a></p>
 
 
 </section>
@@ -233,7 +237,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/matthewtcota\.com\/msuRcamp\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -247,6 +251,13 @@ ul.task-list li input[type="checkbox"] {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            // default icon
+            link.classList.add("external");
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {

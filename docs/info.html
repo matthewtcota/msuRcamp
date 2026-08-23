@@ -112,6 +112,10 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="./resour.html"> 
 <span class="menu-text">Extra Resources</span></a>
   </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./example.html"> 
+<span class="menu-text">Example Code</span></a>
+  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -147,10 +151,10 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="contact-information" class="level2">
 <h2 class="anchored" data-anchor-id="contact-information">Contact Information</h2>
-<p><strong>Shahryar Minhas</strong>: minhassh [at] msu [dot] edu</p>
-<p><strong>Andy Halterman</strong> halterm3 [at] msu [dot] edu</p>
-<p><strong>Soyeon Park</strong> sypark [at] msu [dot] edu</p>
-<p><strong>Matt Cota</strong>: cotamatt [at] msu [dot] edu</p>
+<p><strong>Shahryar Minhas</strong>: minhassh [at] msu [dot] edu * <a href="https://s7minhas.com/" class="external" target="_blank">Link to the Shahryar’s website</a></p>
+<p><strong>Andy Halterman</strong> halterm3 [at] msu [dot] edu * <a href="https://andrewhalterman.com/" class="external" target="_blank">Link to the Shahryar’s website</a></p>
+<p><strong>Soyeon Park</strong> sypark [at] msu [dot] edu * <a href="https://soyeon513.github.io/" class="external" target="_blank">Link to the Soyeon’s website</a></p>
+<p><strong>Matt Cota</strong>: cotamatt [at] msu [dot] edu * <a href="* https://matthewtcota.com/" class="external" target="_blank">Link to the Matt’s website</a></p>
 
 
 </section>
@@ -229,7 +233,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/matthewtcota\.com\/msuRcamp\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -243,6 +247,13 @@ ul.task-list li input[type="checkbox"] {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            // default icon
+            link.classList.add("external");
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
