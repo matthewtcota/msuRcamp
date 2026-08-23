@@ -50,7 +50,7 @@ Today we will build on Tuesday’s introduction to the `tidyverse` by practicing
 
 You will to download these files for today's class:
 
-* [Click to download Wednesday's files](3_Wednesday_DataManipulationII.zip)
+* [Click to download Wednesday's files](files/3_Wednesday_DataManipulationII.zip)
 
 <br>
 <br>
@@ -64,7 +64,7 @@ Today we'll learn the basics of `ggplot2`, one of the most popular packages to c
 
 You will to download these files for today's class:
 
-* [Click to download Thursday's files](4_Thursday_DataVisualizationI.zip)
+* [Click to download Thursday's files](files/4_Thursday_DataVisualizationI.zip)
 
 <br>
 <br>
@@ -76,4 +76,4 @@ Today we will continue learning how to visualize data in R using `ggplot2`. We w
 
 You will to download these files for today's class:
 
-* [Click to download Friday's files](5_Friday_DataVisualizationII.zip)
+* [Click to download Friday's files](files/5_Friday_DataVisualizationII.zip)
