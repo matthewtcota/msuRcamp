@@ -7,13 +7,13 @@ On this page you will find links to download the code files for each day of camp
 * [Monday's files (Click to download)](files/1_Monday_Intro.zip)
 
 
-* [Tuesday's files (Click to download)](files/2_Tuesday_DataManipulationI.zip)
+* [Tuesday's files (Click to download)](files/2_Tuesday_DataManipulation1.zip)
 
 
-* [Wednesday's files (Click to download)](files/3_Wednesday_DataManipulationII.zip)
+* [Wednesday's files (Click to download)](files/3_Wednesday_DataManipulation2.zip)
 
 
-* [Thursday's files (Click to download)](files/4_Thursday_DataVisualizationI.zip)
+* [Thursday's files (Click to download)](files/4_Thursday_DataVisualization1.zip)
 
 
-* [Friday's files (Click to download)](files/5_Friday_DataVisualizationII.zip)
+* [Friday's files (Click to download)](files/5_Friday_DataVisualization2.zip)

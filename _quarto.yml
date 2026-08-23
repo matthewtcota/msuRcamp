@@ -3,6 +3,7 @@ project:
   output-dir: docs
 
 website:
+  site-url: "https://matthewtcota.com/msuRcamp/"
   title: "MSU R Camp"
   navbar:
     left:
@@ -19,6 +20,8 @@ website:
 
 format:
   html:
+    link-external-newwindow: true
+    link-external-icon: true
     theme:
       - default
       - custom.scss

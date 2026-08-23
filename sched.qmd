@@ -14,13 +14,13 @@ R has become a popular way to conduct research in political science because of t
 
 Today we will be providing you an introduction to how to write code in R using the RStudio interface. You will need to have the following pieces of software downloaded:
 
-* [Link to the download R](https://mirror.its.umich.edu/cran/)
+* [Link to the download R](https://mirror.its.umich.edu/cran/){.external target="_blank"}
 
-* [Link to the download RStudio](https://docs.posit.co/ide/user/#rstudio-ide-oss-downloads)
+* [Link to the download RStudio](https://docs.posit.co/ide/user/#rstudio-ide-oss-downloads){.external target="_blank"}
 
 You will also need to download these files for today's class:
 
-* [Click to download Monday's files](files/1_Monday_Intro.zip)
+* [Click to download Monday's files](files/1_Monday_Intro.zip){.external target="_blank"}
 
 <br>
 <br>
@@ -36,7 +36,7 @@ Today we will learn the essentials of data manipulation using `tidyverse`, and a
 
 You will to download these files for today's class:
 
-* [Click to download Tuesday's files](files/2_Tuesday_DataManipulationI.zip)
+* [Click to download Tuesday's files](files/2_Tuesday_DataManipulation1.zip){.external target="_blank"}
 
 <br>
 <br>
@@ -46,11 +46,11 @@ You will to download these files for today's class:
 
 Today we will build on Tuesday’s introduction to the `tidyverse` by practicing data manipulation with country-year data. We will practice creating variables with `mutate()`, `if_else()`, and `case_when()`, and calculating grouped summaries with `group_by()` and `summarise()`. We will also learn how to merge two datasets using joins. Throughout the session, we will work with data on membership in intergovernmental organizations (IGOs) and a subset of V-Dem indicators.
 
-* [Link to the `tidyverse` website](https://tidyverse.org/)
+* [Link to the `tidyverse` website](https://tidyverse.org/){.external target="_blank"}
 
 You will to download these files for today's class:
 
-* [Click to download Wednesday's files](files/3_Wednesday_DataManipulationII.zip)
+* [Click to download Wednesday's files](files/3_Wednesday_DataManipulation2.zip){.external target="_blank"}
 
 <br>
 <br>
@@ -60,11 +60,11 @@ You will to download these files for today's class:
 
 Today we'll learn the basics of `ggplot2`, one of the most popular packages to create plots and data visualizations. Plotting in `ggplot2` builds on what we learned from the `tidyverse` to create plots in a tidy format. We'll begin with univariate variables and will focus on visualizing data in bar plots using `geom_bar()`. We will again be using the U.S. Supreme Court Justices data to understand the gender and ideological distribution of the Court, and tenure of the justices.
 
-* [Link to the `ggplot2` website](https://ggplot2.tidyverse.org/)
+* [Link to the `ggplot2` website](https://ggplot2.tidyverse.org/){.external target="_blank"}
 
 You will to download these files for today's class:
 
-* [Click to download Thursday's files](files/4_Thursday_DataVisualizationI.zip)
+* [Click to download Thursday's files](files/4_Thursday_DataVisualization1.zip){.external target="_blank"}
 
 <br>
 <br>
@@ -76,4 +76,4 @@ Today we will continue learning how to visualize data in R using `ggplot2`. We w
 
 You will to download these files for today's class:
 
-* [Click to download Friday's files](files/5_Friday_DataVisualizationII.zip)
+* [Click to download Friday's files](files/5_Friday_DataVisualization2.zip){.external target="_blank"}

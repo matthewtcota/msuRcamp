@@ -12,7 +12,7 @@ Gelman, Andrew, Jennifer Hill, and Aki Vehtari. 2020. *Regression and Other Stor
 
 Imai, Kosuke, and Nora Webb Williams. 2022. *Quantitative Social Science: An Introduction in Tidyverse*. Princeton University Press.
 
-King, Gary, Shiro Kuriwaki, and Yon Soo Park. 2020. "The 'Math Prefresher' and the Collective Future of Political Science Graduate Training." *PS: Political Science & Politics* 53(3): 537-541. [Link to the article](https://gking.harvard.edu/files/prefresher.pdf)
+King, Gary, Shiro Kuriwaki, and Yon Soo Park. 2020. "The 'Math Prefresher' and the Collective Future of Political Science Graduate Training." *PS: Political Science & Politics* 53(3): 537-541. [Link to the article](https://gking.harvard.edu/files/prefresher.pdf){.external target="_blank"}
 
 Sumner, Jane L. 2025. *R for Political Science Research: An Introduction for Absolute Beginners*. Springer.
 
@@ -20,10 +20,10 @@ Wickham, Hadley, Mine Cetinkaya-Rundel, and Garrett Grolemund. 2023. *R for Data
 
 # Webpages
 
-Andy Halterman's website on data visualizations in politics! A great resource for all things `ggplot2`. [Link to Andy's website](https://andrewhalterman.com/courses/data_vis/)
+Andy Halterman's website on data visualizations in politics! A great resource for all things `ggplot2`. [Link to Andy's website](https://andrewhalterman.com/courses/data_vis/){.external target="_blank"}
 
-The website for *R for Data Science* by (Wickham, Cetinkaya-Rundel, and Grolemund), which is a digital version of the book with many how-to's and code examples. [Link to the website](https://r4ds.hadley.nz/)
+The website for *R for Data Science* by (Wickham, Cetinkaya-Rundel, and Grolemund), which is a digital version of the book with many how-to's and code examples. [Link to the website](https://r4ds.hadley.nz/){.external target="_blank"}
 
-The website for the `marginaleffects` package, which you will likely use in PLS 801, and 802 for post-estimation. [Link to the website](https://marginaleffects.com/)
+The website for the `marginaleffects` package, which you will likely use in PLS 801, and 802 for post-estimation. [Link to the website](https://marginaleffects.com/){.external target="_blank"}
 
-The website for the *Regression and Other Stories* by Gelman, Hill, and Vehtari (2020), which includes lots of helpful information on regression and other statistical concepts you will learn about in PLS 801 and PLS 802. [Link to the website](https://avehtari.github.io/ROS-Examples/index.html)
+The website for the *Regression and Other Stories* by Gelman, Hill, and Vehtari (2020), which includes lots of helpful information on regression and other statistical concepts you will learn about in PLS 801 and PLS 802. [Link to the website](https://avehtari.github.io/ROS-Examples/index.html){.external target="_blank"}
