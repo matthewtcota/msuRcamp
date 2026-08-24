@@ -20,6 +20,8 @@ Wickham, Hadley, Mine Cetinkaya-Rundel, and Garrett Grolemund. 2023. *R for Data
 
 # Webpages
 
+The Tidyverse Style Guide website. Following the guidelines provided by the `tidyverse` team will help make your coding much more readable, accessible, and easier! [Link to Andy's website](https://style.tidyverse.org/){.external target="_blank"}
+
 Andy Halterman's website on data visualizations in politics! A great resource for all things `ggplot2`. [Link to Andy's website](https://andrewhalterman.com/courses/data_vis/){.external target="_blank"}
 
 The website for *R for Data Science* by (Wickham, Cetinkaya-Rundel, and Grolemund), which is a digital version of the book with many how-to's and code examples. [Link to the website](https://r4ds.hadley.nz/){.external target="_blank"}
